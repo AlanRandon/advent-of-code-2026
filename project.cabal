@@ -1,0 +1,23 @@
+cabal-version:   3.0
+name:            project
+version:         0.1.0.0
+license:         NONE
+author:          Alan
+build-type:      Simple
+
+common warnings
+    ghc-options: -Wall
+
+executable day-01
+    import:           warnings
+    main-is:          day-01/Main.hs
+    build-depends:    containers ^>=0.7, mtl ^>=2.3.1, base
+    hs-source-dirs:   src
+    default-language: Haskell2010
+
+executable day-02
+    import:           warnings
+    main-is:          day-02/Main.hs
+    build-depends:    containers ^>=0.7, mtl ^>=2.3.1, base
+    hs-source-dirs:   src
+    default-language: Haskell2010
